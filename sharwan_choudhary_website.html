@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sharwan Choudhary creates modern, mobile-friendly websites for small businesses and creators.">
+  <title>Sharwan Choudhary | Website Studio</title>
+  <style>
+    :root{--bg:#08090c;--panel:#111319;--gold:#e8bd55;--text:#f6f5f1;--muted:#a7a8af;--line:#282b33}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#08090ceF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:17px 0;gap:16px}
+    .brand{font-weight:850;letter-spacing:.5px;font-size:1.15rem}.brand span{color:var(--gold)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:.94rem}.links a:hover{color:var(--gold)}
+    .btn{display:inline-block;background:var(--gold);color:#17120a;font-weight:800;padding:12px 19px;border-radius:999px;border:0}
+    .btn.secondary{background:transparent;color:var(--gold);border:1px solid #80672e}
+    .hero{padding:92px 0 75px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:800}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.04;letter-spacing:-2px;margin:15px 0}
+    h1 em{font-style:normal;color:var(--gold)}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .visual{border:1px solid #4b3c1d;background:radial-gradient(circle at 50% 20%,#3a2c13,#15130f 55%,#0d0e12);border-radius:28px;min-height:330px;display:grid;place-items:center;padding:28px;text-align:center}
+    .monogram{font-size:clamp(5rem,12vw,9rem);font-weight:900;color:var(--gold);line-height:1;text-shadow:0 0 45px #e8bd5530}
+    .visual small{display:block;color:#c5b78f;letter-spacing:4px;margin-top:15px}
+    section{padding:68px 0}
+    .section-head{max-width:680px;margin-bottom:30px}
+    h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}
+    .card .icon{font-size:1.7rem}.card h3{margin:12px 0 8px}
+    .samples{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .sample{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#12151b}
+    .sample-top{padding:32px 24px;background:linear-gradient(135deg,#252015,#101116);min-height:150px}
+    .sample-top strong{font-size:1.45rem;color:var(--gold)}
+    .sample-body{padding:20px;color:var(--muted)}
+    .steps{counter-reset:step}.step{display:flex;gap:16px;margin:18px 0}.num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#2a2110;color:var(--gold);font-weight:900}
+    .contact{background:linear-gradient(135deg,#17130b,#101116);border:1px solid #4b3c1d;border-radius:24px;padding:clamp(25px,5vw,55px);text-align:center}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0}.grid{grid-template-columns:1fr}.samples{grid-template-columns:1fr}.links{gap:12px;font-size:.82rem}.links a:nth-child(2){display:none}.visual{min-height:240px}nav .btn{padding:10px 13px;font-size:.85rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">SC<span>.</span> STUDIO</a>
+      <div class="links"><a href="#services">Services</a><a href="#work">Examples</a><a href="#process">Process</a></div>
+      <a class="btn" href="#contact">Get a website</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Independent website creator</div>
+      <h1>Small business.<br><em>Big online presence.</em></h1>
+      <p class="lead">I'm Sharwan Choudhary. I help small businesses, local shops and creators present their work online with clean, modern and mobile-friendly websites.</p>
+      <div class="actions"><a class="btn" href="#contact">Discuss your website</a><a class="btn secondary" href="#services">Explore services</a></div>
+    </div>
+    <div class="visual"><div><div class="monogram">SC</div><small>DESIGN · BUILD · GROW</small></div></div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What I can make</div><h2>Simple websites that work on phones.</h2><p class="muted">Starter services for businesses that need a professional first impression online.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">✦</div><h3>Business landing page</h3><p class="muted">A one-page site with business details, services, photos and contact buttons.</p></article>
+        <article class="card"><div class="icon">▣</div><h3>Product showcase</h3><p class="muted">Display products or packages in a clear, attractive layout. Online payments can be added through a suitable provider.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Creator portfolio</h3><p class="muted">Showcase videos, projects, social links and ways for clients to contact you.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Concept previews</div><h2>Website styles to get started</h2><p class="muted">These are sample concepts—not completed client projects.</p></div>
+      <div class="samples">
+        <article class="sample"><div class="sample-top"><strong>LOCAL BUSINESS</strong><p>Trusted service. Clear information.</p></div><div class="sample-body">Home · Services · About · Contact</div></article>
+        <article class="sample"><div class="sample-top"><strong>CREATOR PORTFOLIO</strong><p>Your work, presented beautifully.</p></div><div class="sample-body">Projects · Gallery · Social links · Enquiries</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">How it works</div><h2>Clear steps. No confusion.</h2></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>Tell me what you need</strong><div class="muted">Share your business name, services and preferred style.</div></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Review the first draft</strong><div class="muted">Check the layout and request reasonable changes before final delivery.</div></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Publish your website</strong><div class="muted">Choose hosting and domain options. Free hosting may use a provider subdomain; custom domains usually cost money.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div class="eyebrow">Let's build something</div><h2>Need a website for your business?</h2>
+        <p class="muted">Send a message to discuss your requirements and get a quote.</p>
+        <!-- Replace the placeholder email below with your real email before publishing. -->
+        <a class="btn" href="mailto:YOUR_EMAIL_HERE?subject=Website%20Enquiry">Email Sharwan</a>
+        <p class="muted" style="font-size:.85rem;margin-top:18px">Before publishing, replace YOUR_EMAIL_HERE with your email address.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Sharwan Choudhary · Website services</div></footer>
+</body>
+</html>
